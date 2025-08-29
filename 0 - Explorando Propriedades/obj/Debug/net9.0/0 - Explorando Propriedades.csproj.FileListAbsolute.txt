@@ -1,0 +1,17 @@
+F:\2 - Dev\5 - Bootcamps\1 - Bootcamp DIO XpInc\3 - Módulo 2\0 - Explorando Propriedades\bin\Debug\net9.0\0 - Explorando Propriedades.exe
+F:\2 - Dev\5 - Bootcamps\1 - Bootcamp DIO XpInc\3 - Módulo 2\0 - Explorando Propriedades\bin\Debug\net9.0\0 - Explorando Propriedades.deps.json
+F:\2 - Dev\5 - Bootcamps\1 - Bootcamp DIO XpInc\3 - Módulo 2\0 - Explorando Propriedades\bin\Debug\net9.0\0 - Explorando Propriedades.runtimeconfig.json
+F:\2 - Dev\5 - Bootcamps\1 - Bootcamp DIO XpInc\3 - Módulo 2\0 - Explorando Propriedades\bin\Debug\net9.0\0 - Explorando Propriedades.dll
+F:\2 - Dev\5 - Bootcamps\1 - Bootcamp DIO XpInc\3 - Módulo 2\0 - Explorando Propriedades\bin\Debug\net9.0\0 - Explorando Propriedades.pdb
+F:\2 - Dev\5 - Bootcamps\1 - Bootcamp DIO XpInc\3 - Módulo 2\0 - Explorando Propriedades\obj\Debug\net9.0\0 - Explorando Propriedades.GeneratedMSBuildEditorConfig.editorconfig
+F:\2 - Dev\5 - Bootcamps\1 - Bootcamp DIO XpInc\3 - Módulo 2\0 - Explorando Propriedades\obj\Debug\net9.0\0 - Explorando Propriedades.AssemblyInfoInputs.cache
+F:\2 - Dev\5 - Bootcamps\1 - Bootcamp DIO XpInc\3 - Módulo 2\0 - Explorando Propriedades\obj\Debug\net9.0\0 - Explorando Propriedades.AssemblyInfo.cs
+F:\2 - Dev\5 - Bootcamps\1 - Bootcamp DIO XpInc\3 - Módulo 2\0 - Explorando Propriedades\obj\Debug\net9.0\0 - Explorando Propriedades.csproj.CoreCompileInputs.cache
+F:\2 - Dev\5 - Bootcamps\1 - Bootcamp DIO XpInc\3 - Módulo 2\0 - Explorando Propriedades\obj\Debug\net9.0\0 - Explorando Propriedades.dll
+F:\2 - Dev\5 - Bootcamps\1 - Bootcamp DIO XpInc\3 - Módulo 2\0 - Explorando Propriedades\obj\Debug\net9.0\refint\0 - Explorando Propriedades.dll
+F:\2 - Dev\5 - Bootcamps\1 - Bootcamp DIO XpInc\3 - Módulo 2\0 - Explorando Propriedades\obj\Debug\net9.0\0 - Explorando Propriedades.pdb
+F:\2 - Dev\5 - Bootcamps\1 - Bootcamp DIO XpInc\3 - Módulo 2\0 - Explorando Propriedades\obj\Debug\net9.0\0 - Explorando Propriedades.genruntimeconfig.cache
+F:\2 - Dev\5 - Bootcamps\1 - Bootcamp DIO XpInc\3 - Módulo 2\0 - Explorando Propriedades\obj\Debug\net9.0\ref\0 - Explorando Propriedades.dll
+F:\2 - Dev\5 - Bootcamps\1 - Bootcamp DIO XpInc\3 - Módulo 2\0 - Explorando Propriedades\bin\Debug\net9.0\Newtonsoft.Json.dll
+F:\2 - Dev\5 - Bootcamps\1 - Bootcamp DIO XpInc\3 - Módulo 2\0 - Explorando Propriedades\obj\Debug\net9.0\0 - Explorando Propriedades.csproj.AssemblyReference.cache
+F:\2 - Dev\5 - Bootcamps\1 - Bootcamp DIO XpInc\3 - Módulo 2\0 - Explorando Propriedades\obj\Debug\net9.0\0 - Expl.CE8E14A1.Up2Date
